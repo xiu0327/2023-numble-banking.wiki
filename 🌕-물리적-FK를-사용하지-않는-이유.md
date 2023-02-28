@@ -1,7 +1,6 @@
 ## 물리적 FK를 사용하지 않는 이유
 
-<img width="900" alt="erd" src="https://user-images.githubusercontent.com/78461009/221342838-6e960d7b-1605-4c76-94f3-5eb2cc6545fa.png">
-
+<img width="800" alt="스크린샷 2023-02-28 오후 5 11 59" src="https://user-images.githubusercontent.com/78461009/221792815-be1469d7-ca8f-4e1d-81bd-9b177e7febad.png">
 
 이번 프로젝트를 진행하며 DB에 물리적 FK를 걸지 않기로 했다. ERD에는 관계를 표현하기 위해 FK를 표시해뒀을 뿐, 실제 DB엔 물리적 FK가 걸려있지 않다.
 
